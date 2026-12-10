@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.1](https://github.com/go-mailx/mailx/compare/v1.1.0...v1.1.1) (2026-12-10)
+
+
+### Other
+
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([#9](https://github.com/go-mailx/mailx/issues/9)) ([4e16f42](https://github.com/go-mailx/mailx/commit/4e16f42b24e1bae35fb06af088a4f171fe7d812d))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([#11](https://github.com/go-mailx/mailx/issues/11)) ([51474ba](https://github.com/go-mailx/mailx/commit/51474ba4e8ce7dec0ad7609288aea1669af6a75f))
+
 ## [1.1.0](https://github.com/go-mailx/mailx/compare/v1.0.2...v1.1.0) (2026-11-04)
 
 
